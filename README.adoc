@@ -1,0 +1,3 @@
+= Radxa X4 Grove Hat Files
+
+This repository has all the KiCAD files needed to make a Grove Hat pcb for a Radxa X4 Single Board Computer.
